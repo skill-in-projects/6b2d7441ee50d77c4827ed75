@@ -1,0 +1,11 @@
+{
+  "name": "Split Shop",
+  "brief": "Split Shop is used by staff of a small online homeware shop to place customer orders and follow each one through three parts: Orders, Stock and Payments. The main screens are the orders list with order detail, stock per product, and a payment status view with a mark-as-paid button.",
+  "pages": [
+    {"name": "Home", "path": "/"},
+    {"name": "Orders", "path": "/#/orders"},
+    {"name": "New order", "path": "/#/orders/new"},
+    {"name": "Stock", "path": "/#/stock"},
+    {"name": "Payments", "path": "/#/payments"}
+  ]
+}
